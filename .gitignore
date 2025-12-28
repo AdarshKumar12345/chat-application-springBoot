@@ -1,0 +1,17 @@
+# Backend
+/chatapplication/target
+/chatapplication/.idea
+/chatapplication/.vscode
+
+# Frontend
+/frontend/node_modules
+/frontend/.next
+/frontend/.env
+/frontend/.env.local
+
+# Common
+*.log
+.DS_Store
+
+
+
